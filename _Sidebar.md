@@ -1,13 +1,13 @@
 ## Semana 1
 ### Configuración del ambiente de trabajo DevOps
 * [Parametrización de integración continua / despliegue continuo]()
-* [Sprint Backlog y asignación por integrante]()
-* [Commits / pullrequest  ]()
+* [Sprint Backlog y asignación por integrante](https://clarango741.atlassian.net/jira/software/projects/PROYEC/boards/1/backlog)
+* [Commits / pullrequest](https://github.com/Grupo5Uniandes2022/symmetrical-octo-parakeet/commits/main)
 * [Flujo de trabajo y estrategia de versionamiento](FlujoGithub)
 * [Ejecución de pruebas]()
 ### Configuración del ambiente de trabajo DevOps
-* [Burndown chart ]()
-* [Velocitychart ]()
+* [Burndown chart](https://clarango741.atlassian.net/jira/software/projects/PROYEC/boards/1/reports/burnup)
+* [Velocity chart]()
 * [Value chart ]()
 ### Tablero del Proyecto
 * [Tablero Proyecto]()
