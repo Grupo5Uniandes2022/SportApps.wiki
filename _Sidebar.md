@@ -4,7 +4,7 @@
 * [Sprint Backlog y asignación por integrante](https://clarango741.atlassian.net/jira/software/projects/PROYEC/boards/1/backlog)
 * [Commits / pullrequest](https://github.com/Grupo5Uniandes2022/symmetrical-octo-parakeet/commits/main)
 * [Flujo de trabajo y estrategia de versionamiento](FlujoGithub)
-* [Ejecución de pruebas]()
+* [Ejecución de pruebas](https://github.com/Grupo5Uniandes2022/SportApps/blob/main/.github/workflows/frontend.yml)
 ### Configuración del ambiente de trabajo DevOps
 * [Burndown chart](https://clarango741.atlassian.net/jira/software/projects/PROYEC/boards/1/reports/burnup)
 * [Velocity chart]()
