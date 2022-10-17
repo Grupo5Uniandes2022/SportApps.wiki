@@ -1,5 +1,33 @@
 # Definición de Actions como Pipelines de Control
 
+## Project GCP
+
+![image](https://user-images.githubusercontent.com/35436861/196098220-40d49d7e-9e2e-421b-a80b-7a9aaefc3c1d.png)
+
+## Service Account
+
+![image](https://user-images.githubusercontent.com/35436861/196098414-bcca1afa-200c-4c26-a91e-a451c1a2cca3.png)
+
+
+### Details
+
+![image](https://user-images.githubusercontent.com/35436861/196098509-360577f0-9456-4411-bebe-88563f19a844.png)
+
+### Permisions
+
+![image](https://user-images.githubusercontent.com/35436861/196098556-d3501673-16a7-4dda-88c0-6b1d631cfc3c.png)
+
+
+### Key
+
+![image](https://user-images.githubusercontent.com/35436861/196098622-d2793f46-a47b-46ef-9e46-3e6683c93f2d.png)
+
+
+## IAM
+
+![image](https://user-images.githubusercontent.com/35436861/196098705-db286371-9f77-4e44-89df-aa200dac1e34.png)
+
+
 ## Tasks for CI
 
 ![image](https://user-images.githubusercontent.com/78576562/196096161-c47412b5-791e-470f-b280-faf66ea7e3a9.png)
