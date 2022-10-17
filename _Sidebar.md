@@ -1,6 +1,6 @@
 ## Semana 1
 ### Configuración del ambiente de trabajo DevOps
-* [Parametrización de integración continua / despliegue continuo]()
+* [Parametrización de integración continua / despliegue continuo](CICD)
 * [Sprint Backlog y asignación por integrante](https://clarango741.atlassian.net/jira/software/projects/PROYEC/boards/1/backlog)
 * [Commits / pullrequest](https://github.com/Grupo5Uniandes2022/symmetrical-octo-parakeet/commits/main)
 * [Flujo de trabajo y estrategia de versionamiento](FlujoGithub)
