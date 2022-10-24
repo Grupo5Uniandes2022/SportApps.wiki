@@ -16,5 +16,5 @@
 -----------
 
 ## Sprint 1
-* [Grafica de Valor]()
+* [Grafica de Valor](https://github.com/Grupo5Uniandes2022/SportApps/wiki/Sprint-1---Gr%C3%A1fica-de-Valor)
 
