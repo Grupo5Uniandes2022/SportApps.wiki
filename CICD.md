@@ -1,6 +1,14 @@
 # Definición de Actions como Pipelines de Control
 Se definieron cuatro pipelines principales:
 - FrontEnd CI: En este pipeline se ejecutarán las pruebas unitarias en un primer alcance con el objetivo de asegurar la calidad del código que se encuentre en producción o en la rama "master". Este pipeline solo se ejecutará si cumple con la condición de que el cambio se haga en el directorio frontend del repositorio y la operación sea un pull_request. 
+![image](https://user-images.githubusercontent.com/78182538/197446362-dfdf2e58-3464-485e-9270-e81d27fac134.png)
+- BackEnd CI: Como en el anterior solo se harán las pruebas si y solo sí hay cambios en el directorio backend y hacen pull_request.
+![image](https://user-images.githubusercontent.com/78182538/197446506-47b8784f-1371-4714-8463-dcacda4120db.png)
+- FrontEnd Deploy: Este pipeline requiere de unas etapas más complejas al conectarse con GCP y hacer el despliegue de los yaml en el cluster de GKE. Para esto es necesario definir una etapa del pipeline que autentique frente a GKE y pueda primero subir la imagen con un Dockerfile a un repositorio de GCP y además hacer el deployment en el GKE aplicando unos YAML previamente configurados.
+[Pipeline de Deployment a GKE](https://github.com/Grupo5Uniandes2022/SportApps/blob/main/.github/workflows/frontend-deploy.yml)
+- BackEnd Deploy: Se maneja la misma lógica con el Front dado que se utiliza Node como base para la construcción y GKE recibe los mismos comandos de aplicar los YAML. Los cambios en este punto van relacionados con el Dockerfile y los YAML a aplicar son distintos.
+- Terraform: Este pipeline integra las plantillas de Terraform con la aplicación automática de los comandos. Sin embargo, este pipeline no se quiere automatizar con la rama master porque un mínimo cambio en la infraestructura puede afectar la disponibilidad y confiabilidad, por tanto debe ser mas controlado y ejecutarse de manera manual.
+-Sonarcloud: Por último, se creo un pipeline para la inspección de código con Sonar Cloud e identificar bugs y deuda técnica, así como la cobertura, una vez se suba código nuevo.
 
 ## Project GCP
 
