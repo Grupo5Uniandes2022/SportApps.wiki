@@ -1,4 +1,6 @@
 # Definición de Actions como Pipelines de Control
+Se definieron cuatro pipelines principales:
+- FrontEnd CI: En este pipeline se ejecutarán las pruebas unitarias en un primer alcance con el objetivo de asegurar la calidad del código que se encuentre en producción o en la rama "master". Este pipeline solo se ejecutará si cumple con la condición de que el cambio se haga en el directorio frontend del repositorio y la operación sea un pull_request. 
 
 ## Project GCP
 
