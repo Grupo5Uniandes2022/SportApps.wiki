@@ -32,3 +32,14 @@
 * [Flujo de trabajo y estrategia de versionamiento](SP1FLEXC) 
 * [Ejecución de pruebas](SPEJP) 
 * [Revisión automática de código](SP1RACOD)
+
+
+#### Historias de usuario detalladas del Sprint 2
+
+* [Detalle de las historias de usuario del Sprint 2](SP1HUSP2) 
+* [Tablero del Proyecto](SP1TABLERO) 
+
+#### Video Entrega Semanal
+
+* [Video con evidencias incluido funcionalidad](VIDEO) 
+
