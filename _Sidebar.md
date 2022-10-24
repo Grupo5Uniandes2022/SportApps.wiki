@@ -15,4 +15,6 @@
 * [Video de Evidencia](https://uniandes.voicethread.com/myvoice/group/23598508)
 -----------
 
+## Sprint 1
+* [Grafica de Valor]()
 
