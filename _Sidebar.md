@@ -25,3 +25,10 @@
 * [Velocity Chart](S1GV)
 * [Burndown Chart](S1BC)
 * [Retrospectiva](S1RETRO)
+
+####  Evidencias de avance DevOps 
+
+* [Commits / PullRequest](SP1CPLL) 
+* [Flujo de trabajo y estrategia de versionamiento](SP1FLEXC) 
+* [Ejecución de pruebas](SPEJP) 
+* [Revisión automática de código](SP1RACOD)
