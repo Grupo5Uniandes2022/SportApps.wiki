@@ -46,7 +46,10 @@
 ## Semana 3
 ### Configuración del ambiente de trabajo DevOps
 
-### Configuración del ambiente de trabajo DevOps
+### Backend 
+
+
+### Gráficas 
 * [Burndown chart](https://clarango741.atlassian.net/jira/software/projects/PROYEC/boards/1/reports/burnup)
 * [Velocity chart -disponible fin sp2]
 * [Value chart ](https://github.com/Grupo5Uniandes2022/SportApps/wiki/Sprint-2---gr%C3%A1fica-mid-sprint)
