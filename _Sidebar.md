@@ -62,5 +62,5 @@
 ### Tablero del Proyecto
 * [Tablero Proyecto](https://clarango741.atlassian.net/jira/software/projects/PROYEC/boards/1/backlog)
 ### Tablero del Proyecto
-* [Video de Evidencia]
+* [Video de Evidencia](https://uniandes.voicethread.com/myvoice/group/23598508)
 -----------
