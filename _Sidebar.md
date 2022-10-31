@@ -48,8 +48,8 @@
 
 ### Configuración del ambiente de trabajo DevOps
 * [Burndown chart](https://clarango741.atlassian.net/jira/software/projects/PROYEC/boards/1/reports/burnup)
-* [Velocity chart]()
-* [Value chart ]()
+* [Velocity chart -disponible fin sp2]
+* [Value chart ](https://github.com/Grupo5Uniandes2022/SportApps/wiki/Sprint-2---gr%C3%A1fica-mid-sprint)
 ### Tablero del Proyecto
 * [Tablero Proyecto](https://clarango741.atlassian.net/jira/software/projects/PROYEC/boards/1/backlog)
 ### Tablero del Proyecto
