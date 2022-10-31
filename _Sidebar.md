@@ -46,7 +46,8 @@
 ## Semana 3
 ### Configuración del ambiente de trabajo DevOps
 
-### Backend 
+### Implementación Fullstack
+* [Mid Sprint](https://github.com/Grupo5Uniandes2022/SportApps/wiki/mid-sp2-fullstack-work)
 
 
 ### Gráficas 
