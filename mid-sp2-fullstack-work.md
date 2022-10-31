@@ -7,7 +7,6 @@ backend para las siguientes historias:
 * Plan nutricional parcialmente
 
 frontend para las siguientes historias:
-Para la parte de frontend
 * Agendar cita
 * Manejar Calendario de Entrenamiento
 * Plan nutricional parcialmente
