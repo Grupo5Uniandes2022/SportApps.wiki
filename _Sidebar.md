@@ -82,6 +82,8 @@ Sprint 2
 * [Ejecución de pruebas](SPEJP) 
 * [Revisión automática de código](SP1RACOD)
 
-#### Historias de usuario detalladas del Sprint 2
+#### Historias de usuario detalladas del Sprint 3
+* [Historias de usuario detalladas del Sprint 3](HUSP3) 
+
 #### Video Entrega Semanal
 * [Video con evidencias incluido funcionalidad](VIDEO) 
