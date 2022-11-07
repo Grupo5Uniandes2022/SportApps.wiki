@@ -73,7 +73,7 @@ Sprint 2
 * [Value Chart](https://github.com/Grupo5Uniandes2022/SportApps/wiki/Sprint-2-gr%C3%A1fica-de-valor)
 * [Velocity Chart](https://github.com/Grupo5Uniandes2022/SportApps/wiki/Sprint-2---Velocity-chart)
 * [Burndown Chart](https://github.com/Grupo5Uniandes2022/SportApps/wiki/Sprint-2---burndown-chart)
-* [Retrospectiva](S1RETRO)
+* [Retrospectiva](https://github.com/Grupo5Uniandes2022/SportApps/wiki/S2Retro)
 
 ####  Evidencias de avance DevOps 
 
