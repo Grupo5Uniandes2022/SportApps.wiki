@@ -83,7 +83,8 @@ Sprint 2
 * [Revisión automática de código](SP1RACOD)
 
 #### Historias de usuario detalladas del Sprint 3
-* [Historias de usuario detalladas del Sprint 3](HUSP3) 
+* [Detalle de las historias de usuario del Sprint 3](SP3HUD) 
+* [Tablero del Proyecto](SP3TABLERO) 
 
 #### Video Entrega Semanal
 * [Video con evidencias incluido funcionalidad](VIDEO) 
