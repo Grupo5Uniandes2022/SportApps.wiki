@@ -70,7 +70,7 @@ Sprint 2
 
 #### Evidencias de cierre sprint
 
-* [Value Chart](https://github.com/Grupo5Uniandes2022/SportApps/wiki/Sprint-1---Gr%C3%A1fica-de-Valor)
+* [Value Chart](https://github.com/Grupo5Uniandes2022/SportApps/wiki/Sprint-2-gr%C3%A1fica-de-valor)
 * [Velocity Chart](S1GV)
 * [Burndown Chart](S1BC)
 * [Retrospectiva](S1RETRO)
