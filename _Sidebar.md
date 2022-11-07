@@ -64,3 +64,24 @@
 ### Tablero del Proyecto
 * [Video de Evidencia](https://uniandes.voicethread.com/myvoice/group/23598508)
 -----------
+## Semana 4
+
+Sprint 2
+
+#### Evidencias de cierre sprint
+
+* [Value Chart](https://github.com/Grupo5Uniandes2022/SportApps/wiki/Sprint-1---Gr%C3%A1fica-de-Valor)
+* [Velocity Chart](S1GV)
+* [Burndown Chart](S1BC)
+* [Retrospectiva](S1RETRO)
+
+####  Evidencias de avance DevOps 
+
+* [Commits / PullRequest](SP1CPLL) 
+* [Flujo de trabajo y estrategia de versionamiento](SP1FLEXC) 
+* [Ejecución de pruebas](SPEJP) 
+* [Revisión automática de código](SP1RACOD)
+
+#### Historias de usuario detalladas del Sprint 2
+#### Video Entrega Semanal
+* [Video con evidencias incluido funcionalidad](VIDEO) 
