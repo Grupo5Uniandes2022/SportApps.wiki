@@ -101,7 +101,7 @@ Sprint 2
 
 ### Gráficas 
 * [Burndown chart](s5burdon)
-* [Velocity chart](VelocityChart3)
+* [Velocity chart](VelocityChart5)
 * [Value chart ](https://github.com/Grupo5Uniandes2022/SportApps/wiki/Sprint-2---gr%C3%A1fica-mid-sprint)
 ### Tablero del Proyecto
 * [Tablero Proyecto](https://clarango741.atlassian.net/jira/software/projects/PROYEC/boards/1/backlog)
