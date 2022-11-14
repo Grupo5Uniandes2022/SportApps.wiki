@@ -98,9 +98,6 @@ Sprint 2
 * [Flujo de trabajo y estrategia de versionamiento](FlujoGithub)
 * [Ejecución de pruebas](S5TEST)
 
-### Implementación Fullstack
-* [Mid Sprint](https://github.com/Grupo5Uniandes2022/SportApps/wiki/mid-sp2-fullstack-work)
-
 
 ### Gráficas 
 * [Burndown chart](https://clarango741.atlassian.net/jira/software/projects/PROYEC/boards/1/reports/burnup)
