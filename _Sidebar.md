@@ -96,7 +96,7 @@ Sprint 2
 * [Sprint Backlog y asignación por integrante](S5SPRINT3)
 * [Commits / pullrequest](https://github.com/Grupo5Uniandes2022/symmetrical-octo-parakeet/commits/main)
 * [Flujo de trabajo y estrategia de versionamiento](FlujoGithub)
-* [Ejecución de pruebas](https://github.com/Grupo5Uniandes2022/SportApps/blob/main/.github/workflows/frontend.yml)
+* [Ejecución de pruebas](S5TEST)
 
 ### Implementación Fullstack
 * [Mid Sprint](https://github.com/Grupo5Uniandes2022/SportApps/wiki/mid-sp2-fullstack-work)
