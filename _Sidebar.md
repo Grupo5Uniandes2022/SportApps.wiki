@@ -88,3 +88,28 @@ Sprint 2
 
 #### Video Entrega Semanal
 * [Video con evidencias incluido funcionalidad](VIDEO) 
+
+
+## Semana 5
+### Configuración del ambiente de trabajo DevOps
+* [Parametrización de integración continua / despliegue continuo](CICD)
+* [Sprint Backlog y asignación por integrante](https://clarango741.atlassian.net/jira/software/projects/PROYEC/boards/1/backlog)
+* [Commits / pullrequest](https://github.com/Grupo5Uniandes2022/symmetrical-octo-parakeet/commits/main)
+* [Flujo de trabajo y estrategia de versionamiento](FlujoGithub)
+* [Ejecución de pruebas](https://github.com/Grupo5Uniandes2022/SportApps/blob/main/.github/workflows/frontend.yml)
+
+### Implementación Fullstack
+* [Mid Sprint](https://github.com/Grupo5Uniandes2022/SportApps/wiki/mid-sp2-fullstack-work)
+
+
+### Gráficas 
+* [Burndown chart](https://clarango741.atlassian.net/jira/software/projects/PROYEC/boards/1/reports/burnup)
+* [Velocity chart](VelocityChart3)
+* [Value chart ](https://github.com/Grupo5Uniandes2022/SportApps/wiki/Sprint-2---gr%C3%A1fica-mid-sprint)
+### Tablero del Proyecto
+* [Tablero Proyecto](https://clarango741.atlassian.net/jira/software/projects/PROYEC/boards/1/backlog)
+### Tablero del Proyecto
+* [Video de Evidencia](https://uniandes.voicethread.com/myvoice/group/23598508)
+-----------
+
+
