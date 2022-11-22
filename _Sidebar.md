@@ -121,8 +121,8 @@ Sprint 2
 
 ### Gráficas 
 * [Burndown chart](s5burdon)
-* [Velocity chart](VelocityChart5)
-* [Value chart ](s5valuechart)
+* [Velocity chart](VelocityChart6)
+* [Value chart ](s6valuechart)
 ### Tablero del Proyecto
 * [Tablero Proyecto](https://clarango741.atlassian.net/jira/software/projects/PROYEC/boards/1/backlog)
 ### Tablero del Proyecto
