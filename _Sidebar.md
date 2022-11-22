@@ -120,7 +120,7 @@ Sprint 2
 
 
 ### Gráficas 
-* [Burndown chart](s5burdon)
+* [Burndown chart](s6burdon)
 * [Velocity chart](VelocityChart6)
 * [Value chart ](s6valuechart)
 ### Tablero del Proyecto
