@@ -148,7 +148,7 @@ Sprint 3
 * [Revisión automática de código](SP1RACOD)
 
 #### Sonar Cloud Integracion
-* [Integracion SonarCloud](Integracion SonarCloud)
+* [Integracion SonarCloud](Integracion-SonarCloud)
 
 #### Historias de usuario detalladas del Sprint 3
 * [Detalle de las historias de usuario del Sprint 3](SP3HUD) 
