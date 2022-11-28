@@ -129,5 +129,23 @@ Sprint 2
 * [Video de Evidencia](https://uniandes.voicethread.com/myvoice/group/23598508)
 -----------
 
+## Semana 7
+### Configuración del ambiente de trabajo DevOps
+* [Parametrización de integración continua / despliegue continuo](CICD)
+* [Sprint Backlog y asignación por integrante](S5SPRINT3)
+* [Commits / pullrequest](https://github.com/Grupo5Uniandes2022/symmetrical-octo-parakeet/commits/main)
+* [Flujo de trabajo y estrategia de versionamiento](FlujoGithub)
+* [Ejecución de pruebas](S5TEST)
+
+
+### Gráficas 
+* [Burndown chart](s6burdon)
+* [Velocity chart](VelocityChart6)
+* [Value chart ](s6valuechart)
+### Tablero del Proyecto
+* [Tablero Proyecto](https://clarango741.atlassian.net/jira/software/projects/PROYEC/boards/1/backlog)
+### Tablero del Proyecto
+* [Video de Evidencia](https://uniandes.voicethread.com/myvoice/group/23598508)
+-----------
 
 
