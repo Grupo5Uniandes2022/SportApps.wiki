@@ -138,7 +138,7 @@ Sprint 3
 * [Value Chart](https://github.com/Grupo5Uniandes2022/SportApps/wiki/Sprint-3-gr%C3%A1fica-de-valor)
 * [Velocity Chart](https://github.com/Grupo5Uniandes2022/SportApps/wiki/Sprint-3-Velocity-chart)
 * [Burndown Chart](https://github.com/Grupo5Uniandes2022/SportApps/wiki/Sprint-3-Burndown-chart)
-* [Retrospectiva](https://github.com/Grupo5Uniandes2022/SportApps/wiki/S2Retro)
+* [Retrospectiva](https://github.com/Grupo5Uniandes2022/SportApps/wiki/S3Retro)
 
 ####  Evidencias de avance DevOps 
 
@@ -155,6 +155,7 @@ Sprint 3
 * [Tablero del Proyecto](SP3TABLERO) 
 
 #### Video Entrega Semanal
-* [Video con evidencias incluido funcionalidad](VIDEO) 
+* [Video de Evidencia Semana 2 Sp3](https://uniandes.voicethread.com/myvoice/group/23598508)
+* [Video con evidencias incluido funcionalidad](https://github.com/Grupo5Uniandes2022/SportApps/wiki/VIDEO-SP3) 
 -----------
 
