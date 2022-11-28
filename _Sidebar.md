@@ -147,6 +147,9 @@ Sprint 3
 * [Ejecución de pruebas](SPEJP) 
 * [Revisión automática de código](SP1RACOD)
 
+#### Sonar Cloud Integracion
+* [Integracion SonarCloud](Integracion SonarCloud)
+
 #### Historias de usuario detalladas del Sprint 3
 * [Detalle de las historias de usuario del Sprint 3](SP3HUD) 
 * [Tablero del Proyecto](SP3TABLERO) 
