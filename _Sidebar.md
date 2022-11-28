@@ -136,8 +136,8 @@ Sprint 3
 #### Evidencias de cierre sprint
 
 * [Value Chart](https://github.com/Grupo5Uniandes2022/SportApps/wiki/Sprint-2-gr%C3%A1fica-de-valor)
-* [Velocity Chart](https://github.com/Grupo5Uniandes2022/SportApps/wiki/Sprint-2---Velocity-chart)
-* [Burndown Chart](https://github.com/Grupo5Uniandes2022/SportApps/wiki/Sprint-2---burndown-chart)
+* [Velocity Chart](https://github.com/Grupo5Uniandes2022/SportApps/wiki/Sprint-3-Velocity-chart)
+* [Burndown Chart](https://github.com/Grupo5Uniandes2022/SportApps/wiki/Sprint-3-Burndown-chart)
 * [Retrospectiva](https://github.com/Grupo5Uniandes2022/SportApps/wiki/S2Retro)
 
 ####  Evidencias de avance DevOps 
