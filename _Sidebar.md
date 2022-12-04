@@ -166,7 +166,7 @@ Sprint 3
 * [Consolidado entrega Final](https://github.com/Grupo5Uniandes2022/SportApps/wiki/Consolidado-Entrega-Final)
 * [Video Exposición Final](https://github.com/Grupo5Uniandes2022/SportApps/wiki/Video-Final)
 * [Manual de Usuario]()
-* [Manual de Usuario Técnico]()
+* [Manual de Usuario Técnico](https://github.com/Grupo5Uniandes2022/SportApps/wiki/Manual-usuario-T%C3%A9cnico)
 -----------
 
 
