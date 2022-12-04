@@ -159,3 +159,13 @@ Sprint 3
 * [Video con evidencias incluido funcionalidad](https://github.com/Grupo5Uniandes2022/SportApps/wiki/VIDEO-SP3) 
 -----------
 
+## Semana 8
+
+#### Evidencias de cierre Proyecto Integrador II
+
+* [Video Exposisción Final]()
+* [Manual de Usuario]()
+* [Manual de Usuario Técnico]()
+-----------
+
+
