@@ -6,10 +6,13 @@ Es importante recalcar que para el front y back se crearon Dockerfiles cuyas ima
 
 Las plantillas de terraform se encuentran en el siguiente enlace:
 https://github.com/Grupo5Uniandes2022/SportApps/tree/main/terraform
+
 Para el backend se crearon los siguientes templates para el despliegue en el cluster:
 https://github.com/Grupo5Uniandes2022/SportApps/tree/main/backend/gke
+
 Para el front-end se crearon los siguientes templates para el despliegue en el cluster:
 https://github.com/Grupo5Uniandes2022/SportApps/tree/main/frontend/gke
+
 
 ![image](https://user-images.githubusercontent.com/78182538/205501718-70040f97-2076-49ff-a39a-4a12e928ede3.png)
 
