@@ -163,7 +163,8 @@ Sprint 3
 
 #### Evidencias de cierre Proyecto Integrador II
 
-* [Video Exposisción Final]()
+* [Consolidado entrega Final]()
+* [Video Exposición Final]()
 * [Manual de Usuario]()
 * [Manual de Usuario Técnico]()
 -----------
