@@ -1,6 +1,6 @@
 ## Video exposición Final
 En el siguiente enlace se encuentra la presentación del proyecto para un usuario común donde se explican cada uno de los componentes finales conseguidos en el proyecto.
-- [Video Final]()
+- [Video Final](https://github.com/Grupo5Uniandes2022/SportApps/wiki/Video-Final)
 
 ## Manual de Usuario
 En este espacio se puede visualizar cuales son los campos, funcionalidades, y flujos que debe tener presente cada usuario que desee utilizar la aplicación de SportsApp, tanto para el componente web como el componente APP móvil. 
